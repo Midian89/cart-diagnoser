@@ -1,0 +1,46 @@
+# Python / test tooling
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Local databases and runtime data (datasets are versioned releases,
+# not source)
+*.db
+data/
+
+# Vendor software (RetroStage) - not ours, never distributed
+vendor/
+
+# ROM content - the owner's own cartridge dumps and everything
+# derived from them. NOT distributed; see reference-dumps/README.md
+# and fixtures/manifest.json for hashes and regeneration.
+acquired/
+
+# Bench probe scripts and local working data (Pax/Adam bench session
+# artifacts and the owner's local diagnosis cases) - never distributed
+btfix.ps1
+bton.ps1
+census.ps1
+cfgfix.ps1
+clickwatch.ps1
+comfix.ps1
+dumpsweep.ps1
+gotogen.ps1
+guishot.ps1
+launch_apps.ps1
+menuprobe.ps1
+portwatch.ps1
+probe3.ps1
+progprobe.ps1
+rbprobe.ps1
+relaunch.ps1
+tabprobe.ps1
+winprobe.ps1
+v2gui-baseline.png
+cases/
+logs/
+reference-dumps/BatmanSG.md
+reference-dumps/Sonic2SG.md
+reference-dumps/MysteryGame.z64
+reference-dumps/RedZone.md
+fixtures/*.bin

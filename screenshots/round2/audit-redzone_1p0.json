@@ -1,0 +1,279 @@
+{
+  "window": {
+    "width": 1360,
+    "height": 800
+  },
+  "widgets": [
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 0,
+      "w": 800,
+      "h": 659,
+      "within_window": true
+    },
+    {
+      "class": "Canvas",
+      "x": 240,
+      "y": 37,
+      "w": 800,
+      "h": 622,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 0,
+      "w": 800,
+      "h": 37,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 654,
+      "y": 8,
+      "w": 124,
+      "h": 21,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 508,
+      "y": 8,
+      "w": 138,
+      "h": 21,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 418,
+      "y": 3,
+      "w": 82,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 332,
+      "y": 3,
+      "w": 82,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 244,
+      "y": 3,
+      "w": 82,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 659,
+      "w": 800,
+      "h": 141,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 248,
+      "y": 685,
+      "w": 784,
+      "h": 109,
+      "within_window": true
+    },
+    {
+      "class": "TProgressbar",
+      "x": 248,
+      "y": 665,
+      "w": 784,
+      "h": 18,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 1040,
+      "y": 0,
+      "w": 320,
+      "h": 800,
+      "within_window": true
+    },
+    {
+      "class": "Text",
+      "x": 1050,
+      "y": 38,
+      "w": 300,
+      "h": 752,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 1050,
+      "y": 10,
+      "w": 63,
+      "h": 24,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 0,
+      "y": 0,
+      "w": 240,
+      "h": 800,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 759,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 724,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "Listbox",
+      "x": 10,
+      "y": 355,
+      "w": 220,
+      "h": 361,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 332,
+      "w": 69,
+      "h": 19,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 289,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 250,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TEntry",
+      "x": 10,
+      "y": 225,
+      "w": 220,
+      "h": 21,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 206,
+      "w": 160,
+      "h": 19,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 10,
+      "y": 171,
+      "w": 220,
+      "h": 21,
+      "within_window": true
+    },
+    {
+      "class": "TCombobox",
+      "x": 10,
+      "y": 144,
+      "w": 220,
+      "h": 21,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 125,
+      "w": 39,
+      "h": 19,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 82,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TCombobox",
+      "x": 10,
+      "y": 57,
+      "w": 220,
+      "h": 21,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 38,
+      "w": 40,
+      "h": 19,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 10,
+      "w": 130,
+      "h": 24,
+      "within_window": true
+    }
+  ],
+  "all_within_window": true,
+  "widget_count": 30,
+  "state": "redzone",
+  "map_state": "dump_available",
+  "canvas": {
+    "viewport": {
+      "width": 800,
+      "height": 622
+    },
+    "item_count": 53,
+    "out_of_bounds": [],
+    "all_items_within_viewport": true,
+    "text_item_count": 36,
+    "min_text_size": 12,
+    "pin_label_count": 0,
+    "pin_label_collisions": [],
+    "required_counts": {
+      "pin_labels": 0
+    },
+    "counts_ok": true,
+    "counts": {
+      "canvas_items": 53,
+      "text_items": 36,
+      "pin_labels": 0
+    }
+  },
+  "scale_factor": 1.0,
+  "tk_scaling": 1.3333333333333333,
+  "status_text": "The ROM is alive -- structured data is arriving -- but the dump is faulty: 8 data line(s) held constant: D8, D9, D10, D11, D12, D13, D14, D15; address aliasing on byte address bit(s) A9, A10, A18, A19, A20 (mask 0x1C0600, verified against the whole image); the image holds 65536 unique bytes; Genesis header present (system 'E\\x00A\\x00G\\x00N\\x00S\\x00S\\x00 \\x00', serial 'M\\x00T\\x004\\x003\\x006\\x00 \\x000'); checksum INVALID. The cartridge's board is NOT established by any evidence, so no pin mapping is claimed for these signals: identifying the board from the physical cartridge comes before any pin-level work. Leading hypothesis: Common local conductive-path fault (bridge or conductive contamination holding a group of neighbouring nets) (support 40.0 on the evidence-family ranking; bench measurement is required to confirm -- physical confirmation status: required).",
+  "progress_mode": "indeterminate",
+  "findings_chars": 2210
+}

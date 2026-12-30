@@ -1,0 +1,277 @@
+{
+  "window": {
+    "width": 1900,
+    "height": 1061
+  },
+  "widgets": [
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 0,
+      "w": 1340,
+      "h": 1000,
+      "within_window": true
+    },
+    {
+      "class": "Canvas",
+      "x": 240,
+      "y": 47,
+      "w": 1340,
+      "h": 953,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 0,
+      "w": 1340,
+      "h": 47,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 844,
+      "y": 8,
+      "w": 176,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 640,
+      "y": 8,
+      "w": 196,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 506,
+      "y": 3,
+      "w": 126,
+      "h": 41,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 376,
+      "y": 3,
+      "w": 126,
+      "h": 41,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 244,
+      "y": 3,
+      "w": 126,
+      "h": 41,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 1000,
+      "w": 1340,
+      "h": 61,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 248,
+      "y": 1026,
+      "w": 1324,
+      "h": 29,
+      "within_window": true
+    },
+    {
+      "class": "TProgressbar",
+      "x": 248,
+      "y": 1006,
+      "w": 1324,
+      "h": 18,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 1580,
+      "y": 0,
+      "w": 320,
+      "h": 1061,
+      "within_window": true
+    },
+    {
+      "class": "Text",
+      "x": 1590,
+      "y": 48,
+      "w": 300,
+      "h": 1003,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 1590,
+      "y": 10,
+      "w": 91,
+      "h": 34,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 0,
+      "y": 0,
+      "w": 240,
+      "h": 1061,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 1010,
+      "w": 220,
+      "h": 41,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 965,
+      "w": 220,
+      "h": 41,
+      "within_window": true
+    },
+    {
+      "class": "Listbox",
+      "x": 10,
+      "y": 475,
+      "w": 220,
+      "h": 482,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 442,
+      "w": 103,
+      "h": 29,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 389,
+      "w": 220,
+      "h": 41,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 340,
+      "w": 220,
+      "h": 41,
+      "within_window": true
+    },
+    {
+      "class": "TEntry",
+      "x": 10,
+      "y": 305,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 276,
+      "w": 220,
+      "h": 29,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 10,
+      "y": 231,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TCombobox",
+      "x": 10,
+      "y": 194,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 165,
+      "w": 55,
+      "h": 29,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 112,
+      "w": 220,
+      "h": 41,
+      "within_window": true
+    },
+    {
+      "class": "TCombobox",
+      "x": 10,
+      "y": 77,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 48,
+      "w": 59,
+      "h": 29,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 10,
+      "w": 190,
+      "h": 34,
+      "within_window": true
+    }
+  ],
+  "all_within_window": true,
+  "widget_count": 30,
+  "state": "no_cartridge",
+  "map_state": "no_cartridge",
+  "canvas": {
+    "viewport": {
+      "width": 1340,
+      "height": 953
+    },
+    "item_count": 2,
+    "out_of_bounds": [],
+    "all_items_within_viewport": true,
+    "text_item_count": 1,
+    "min_text_size": 10,
+    "pin_label_count": 0,
+    "pin_label_collisions": [],
+    "required_counts": {},
+    "counts_ok": true,
+    "counts": {
+      "canvas_items": 2,
+      "text_items": 1,
+      "pin_labels": 0
+    }
+  },
+  "scale_factor": 1.5,
+  "tk_scaling": 1.99803343166175,
+  "status_text": "Ready.",
+  "progress_mode": "indeterminate",
+  "findings_chars": 1
+}

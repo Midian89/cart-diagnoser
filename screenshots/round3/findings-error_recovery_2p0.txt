@@ -1,0 +1,13 @@
+COMPLETION SUMMARY
+------------------
+Acquisition failed -- no diagnosis was run. file does not exist: C:\\\\\\\\\\\\\\\\Pax\\\\\\\\\\\\\\\\cart-diagnoser\\\\\\\\\\\\\\\\harness-home-r3\\\\\\\\\\\\\\\\no-such-dump.md
+Acquisition: failed -- file does not exist: C:\\\\\\\\\\\\\\\\Pax\\\\\\\\\\\\\\\\cart-diagnoser\\\\\\\\\\\\\\\\harness-home-r3\\\\\\\\\\\\\\\\no-such-dump.md
+Physical diagnosis: not_run
+Visual: none (none)
+Report: not_run
+Case save: not_run
+Still unknown:
+  - everything about the cartridge: no valid dump was acquired, so no identification, fault or board statement exists for this attempt
+
+FINDINGS DETAIL
+---------------

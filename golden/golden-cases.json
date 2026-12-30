@@ -1,0 +1,424 @@
+{
+ "cases": {
+  "batman": {
+   "acquisition": {
+    "file_name": "BatmanSG.md",
+    "method": "dump file diagnosis (V2 service)",
+    "rig_id": "golden-rig"
+   },
+   "expected": {
+    "applicability": {
+     "board_model_number": "171-5703",
+     "established_scope": "exact_revision",
+     "state": "established"
+    },
+    "claims": {
+     "authorized": [
+      [
+       "connectivity:A14",
+       "document_derived"
+      ],
+      [
+       "connectivity:A15",
+       "document_derived"
+      ],
+      [
+       "connectivity:A17",
+       "document_derived"
+      ],
+      [
+       "connectivity:D12",
+       "document_derived"
+      ],
+      [
+       "connectivity:D13",
+       "document_derived"
+      ],
+      [
+       "connectivity:D14",
+       "document_derived"
+      ],
+      [
+       "connectivity:D15",
+       "document_derived"
+      ],
+      [
+       "connectivity:D4",
+       "document_derived"
+      ],
+      [
+       "connectivity:D5",
+       "document_derived"
+      ],
+      [
+       "connectivity:D6",
+       "document_derived"
+      ],
+      [
+       "connectivity:D7",
+       "document_derived"
+      ],
+      [
+       "routing:A14",
+       "photo_inferred"
+      ],
+      [
+       "routing:A15",
+       "photo_inferred"
+      ],
+      [
+       "routing:A17",
+       "photo_inferred"
+      ],
+      [
+       "routing:D12",
+       "unresolved"
+      ],
+      [
+       "routing:D13",
+       "unresolved"
+      ],
+      [
+       "routing:D14",
+       "unresolved"
+      ],
+      [
+       "routing:D15",
+       "unresolved"
+      ],
+      [
+       "routing:D4",
+       "photo_inferred"
+      ],
+      [
+       "routing:D5",
+       "photo_inferred"
+      ],
+      [
+       "routing:D6",
+       "photo_inferred"
+      ],
+      [
+       "routing:D7",
+       "photo_inferred"
+      ]
+     ],
+     "rejections": []
+    },
+    "engine": {
+     "alias_bits": [
+      14,
+      15,
+      17
+     ],
+     "alias_mask_hex": "0x2C000",
+     "alias_unique_bytes": 65536,
+     "classification": "data_present",
+     "constant_one_data_bits": [],
+     "constant_zero_byte_bits": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "constant_zero_data_bits": [
+      "D4",
+      "D5",
+      "D6",
+      "D7",
+      "D12",
+      "D13",
+      "D14",
+      "D15"
+     ],
+     "header_checksum_valid": false,
+     "platform": "genesis",
+     "sha256": "11d87bf6050127d5af10c4e11d4c5d72016d81af2405a2f48c135eafdbb01683",
+     "size": 524288
+    },
+    "identification": {
+     "catalogue": {
+      "best": null,
+      "candidate_count": 506,
+      "result_status": "unknown",
+      "state": "not_identified",
+      "top_score": 0.0
+     },
+     "fingerprint_game": "Batman",
+     "summary": {
+      "best": "Batman",
+      "score": null,
+      "source": "sha256 fingerprint of a registered reference",
+      "status": "exact"
+     }
+    },
+    "map_view_model": {
+     "board_identity": {
+      "component_part": "MPR-13932",
+      "continuity_anchors": [
+       {
+        "finger": "B4",
+        "note": "pin 40 <-> B4 (Adam's survey, 2026-12-25)",
+        "pin": 40,
+        "resistance_ohms": "~0.5",
+        "signal": "A8w",
+        "status": "continuity_verified"
+       },
+       {
+        "finger": "B32",
+        "note": "pin 30 <-> B32 (Adam's survey, 2026-12-25); GND pin, matches the 40-pin layout GND = pin 30",
+        "pin": 30,
+        "resistance_ohms": "~0.5",
+        "signal": "GND",
+        "status": "continuity_verified"
+       },
+       {
+        "finger": "B16",
+        "note": "pin 12 <-> B16 (/CAS0) (Adam's survey, 2026-12-25); matches OE = pin 12 in the 40-pin layout",
+        "pin": 12,
+        "resistance_ohms": "~0.5",
+        "signal": "OE",
+        "status": "continuity_verified"
+       }
+      ],
+      "model_number": "171-5703",
+      "profile_correction": {
+       "affected_case": "Batman",
+       "corrected_package": "DIP-40 (JEDEC 27C400 layout)",
+       "corrected_value": 40,
+       "date": "2026-12-25",
+       "detail": "Adam's own cart: chip marked SEGA MPR-13932 P20 9118WD041 on board 171-5703 is a 40-pin DIP. The 42-pin expectation was a photo inference and is superseded.",
+       "field": "component.pin_count / package layout",
+       "previous_package": "DIP-42 (JEDEC 27C800 layout)",
+       "previous_value": 42,
+       "reason": "physical package verification 2026-12-25",
+       "recorded_on": "2026-12-29"
+      },
+      "scope": "exact_revision"
+     },
+     "faulty_pins": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      32,
+      34,
+      35
+     ],
+     "geometry_present": true,
+     "logical_view": null,
+     "state": "physical_diagnosis_complete"
+    },
+    "probe_sheet": {
+     "rows": [
+      [
+       22,
+       "D4",
+       "A28",
+       "photo_inferred"
+      ],
+      [
+       23,
+       "D12",
+       "B25",
+       "unresolved"
+      ],
+      [
+       24,
+       "D5",
+       "A25",
+       "photo_inferred"
+      ],
+      [
+       25,
+       "D13",
+       "B24",
+       "unresolved"
+      ],
+      [
+       26,
+       "D6",
+       "A22",
+       "photo_inferred"
+      ],
+      [
+       27,
+       "D14",
+       "B23",
+       "unresolved"
+      ],
+      [
+       28,
+       "D7",
+       "A19",
+       "photo_inferred"
+      ],
+      [
+       29,
+       "D15",
+       "B22",
+       "unresolved"
+      ],
+      [
+       32,
+       "A16w",
+       "A16",
+       "photo_inferred"
+      ],
+      [
+       34,
+       "A14w",
+       "A12",
+       "photo_inferred"
+      ],
+      [
+       35,
+       "A13w",
+       "A10",
+       "photo_inferred"
+      ]
+     ],
+     "text_sha256": "2a09b512016869afcc8d323400027c1e8b725097475fc20dabc4cfc533be6771"
+    },
+    "report_text_sha256": "f4239608ff18cdc92ecbb453f9f6d0c10359ba45bed33ed798a82939e01919a7",
+    "schematic": {
+     "bytes": 56318,
+     "sha256": "c85316594c648d5d9d2d39a070d6a171899735c7a9fc35fc80e3b5631ec3b0bf"
+    },
+    "versions": {
+     "dataset": "no-intro-genesis-2026.11.14",
+     "engine": "2.0.0",
+     "resolver": "2.0.0",
+     "schema": 2
+    }
+   },
+   "file": "BatmanSG.md",
+   "sha256": "11d87bf6050127d5af10c4e11d4c5d72016d81af2405a2f48c135eafdbb01683",
+   "size": 524288
+  },
+  "redzone": {
+   "acquisition": {
+    "file_name": "RedZone.md",
+    "method": "dump file diagnosis (V2 service)",
+    "rig_id": "golden-rig"
+   },
+   "expected": {
+    "applicability": {
+     "board_model_number": null,
+     "established_scope": null,
+     "state": "unassigned"
+    },
+    "claims": {
+     "authorized": [],
+     "rejections": []
+    },
+    "engine": {
+     "alias_bits": [
+      9,
+      10,
+      18,
+      19,
+      20
+     ],
+     "alias_mask_hex": "0x1C0600",
+     "alias_unique_bytes": 65536,
+     "classification": "data_present",
+     "constant_one_data_bits": [],
+     "constant_zero_byte_bits": [],
+     "constant_zero_data_bits": [
+      "D8",
+      "D9",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15"
+     ],
+     "header_checksum_valid": false,
+     "platform": "genesis",
+     "sha256": "97be04c3e64b1e3e6f62fa889f3a2e907b42cc5b75b713f7e48ae45c91dba476",
+     "size": 2097152
+    },
+    "identification": {
+     "catalogue": {
+      "best": "Red Zone (USA, Europe)",
+      "candidate_count": 563,
+      "result_status": "partial",
+      "state": "provisional",
+      "top_score": 0.929
+     },
+     "fingerprint_game": null,
+     "summary": {
+      "best": "Red Zone (USA, Europe)",
+      "score": 0.9285714285714286,
+      "score_label": "ranking score (similarity, not a probability)",
+      "source": "No-Intro catalogue ranking",
+      "status": "partial"
+     }
+    },
+    "map_view_model": {
+     "board_identity": null,
+     "faulty_pins": [],
+     "geometry_present": false,
+     "logical_view": {
+      "address_bits": [
+       9,
+       10,
+       18,
+       19,
+       20
+      ],
+      "data_lanes": [
+       "D8",
+       "D9",
+       "D10",
+       "D11",
+       "D12",
+       "D13",
+       "D14",
+       "D15"
+      ],
+      "physical_status": {
+       "board_established": false,
+       "board_identity": null,
+       "finger_numbers": "unknown",
+       "note": "No board is established for this case, so no pin numbers, finger numbers or routes are known. This view shows the dump's logical fault signature only.",
+       "pin_numbers": "unknown",
+       "routes": "unknown"
+      },
+      "unique_bytes": 65536
+     },
+     "state": "dump_available"
+    },
+    "probe_sheet": {
+     "rows": [],
+     "text_sha256": "22e6258e8507ac71ecb44ed59aaf75d9fcd9fa0d6c7582834ce8fbafc2e1a992"
+    },
+    "report_text_sha256": "cd39a2ab1c830e288fb0539f7bb317194b977c9cd73a0d068130d366611ec320",
+    "schematic": null,
+    "versions": {
+     "dataset": "no-intro-genesis-2026.11.14",
+     "engine": "2.0.0",
+     "resolver": "2.0.0",
+     "schema": 2
+    }
+   },
+   "file": "RedZone.md",
+   "sha256": "97be04c3e64b1e3e6f62fa889f3a2e907b42cc5b75b713f7e48ae45c91dba476",
+   "size": 2097152
+  }
+ },
+ "format": "cartdiag-golden-cases",
+ "format_version": 1,
+ "frozen": "2026-12-23",
+ "notes": "Expected canonical five-surface fingerprints (see cartdiag/golden.py). Hand-verified against the established ground truth for both carts before freezing: Batman D4-D7+D12-D15 constant 0, alias bits 14/15/17, board 171-5703 established, cluster pins 23-36; Red Zone D8-D15 constant 0, alias bits 9/10/18/19/20, 65,536 unique bytes, board unresolved with zero pin claims, catalogue partial ID Red Zone (USA, Europe) ranking score 0.929, #1 of 563 size-matched candidates.",
+ "refrozen_phase_a_2026_12_29": "Re-frozen for the Dec 29 Phase A 40-pin correction ONLY. Field-by-field verification before re-freezing: Red Zone fingerprint byte-identical to the v3.3.0 freeze (zero diffs). Batman diffs confined to pin-level content: faulty pin numbers renumbered to the corrected 40-pin layout, probe-sheet row pin numbers, new profile_correction + continuity_anchors keys on the map board identity, and the report/probe text + schematic digests that embed those pin numbers. Dump-level findings (analysis bits, alias, hashes, sizes, identification) are byte-identical.",
+ "refrozen_round2": "2026-12-23 Round 2: report_text_sha256 and probe_sheet.text_sha256 re-frozen for both cases. ONLY these rendered-text digests moved; engine, identification, applicability, claims, schematic and map fingerprints are byte-identical to the Round 1 freeze (verified field-by-field). Cause: scope item 4 (central binary-text sanitization changes rendered control bytes to escaped form) and scope item 6 (candidate display policy: zero-score candidates no longer rendered; exact-match section shows fingerprint/variants).",
+ "refrozen_round3": "2026-12-23, stress-test round 3: three rendered-text digests re-frozen (batman report_text; redzone report_text + probe sheet text). Verified field-by-field against the round-2 freeze before re-freezing: engine, identification, applicability, claims, schematic and map fingerprints are byte-identical; the text digests moved solely because item 6 reordered the text report answer-first (both cases) and made the board-identification investigation the first next step for an unresolved board (redzone; the probe sheet prints the same next steps). A first re-freeze exposed a volatile value the new BOARD APPLICABILITY section had introduced (the applicability ledger row id, which depends on processing order); the rendered line no longer carries it, both texts were verified identical across alone / after-empty / after-other-case scenarios, and the digests were frozen from those invariant texts.",
+ "round": "stress-test round 1"
+}

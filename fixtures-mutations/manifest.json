@@ -1,0 +1,661 @@
+{
+  "fixtures": {
+    "batman_metadata_title": {
+      "file": "batman_metadata_title.bin",
+      "parent": "BatmanSG.md",
+      "parent_sha256": "11d87bf6050127d5af10c4e11d4c5d72016d81af2405a2f48c135eafdbb01683",
+      "recipe": {
+        "field": "domestic_title",
+        "kind": "metadata_corruption",
+        "length": 48,
+        "offset": 288,
+        "operation": "xor_first_byte_0xff"
+      },
+      "result_sha256": "5f436f6cdf1e290283010574c826d77c2c81b0c48b8fa30fe02c38b563d159f3",
+      "size_bytes": 524288
+    },
+    "batman_single_bit_corruption": {
+      "file": "batman_single_bit_corruption.bin",
+      "parent": "BatmanSG.md",
+      "parent_sha256": "11d87bf6050127d5af10c4e11d4c5d72016d81af2405a2f48c135eafdbb01683",
+      "recipe": {
+        "bit": 5,
+        "kind": "single_bit_corruption",
+        "offset": 123457
+      },
+      "result_sha256": "5940fa1cfe5ee9d73f00be7800495cb33b333e0b8802b333d658e09b747fa6a1",
+      "size_bytes": 524288
+    },
+    "redzone_alias_injection_a9": {
+      "file": "redzone_alias_injection_a9.bin",
+      "parent": "RedZone.md",
+      "parent_sha256": "97be04c3e64b1e3e6f62fa889f3a2e907b42cc5b75b713f7e48ae45c91dba476",
+      "recipe": {
+        "bit": 9,
+        "kind": "alias_injection",
+        "stride": 512
+      },
+      "result_sha256": "97be04c3e64b1e3e6f62fa889f3a2e907b42cc5b75b713f7e48ae45c91dba476",
+      "size_bytes": 2097152
+    },
+    "redzone_truncate_524288": {
+      "file": "redzone_truncate_524288.bin",
+      "parent": "RedZone.md",
+      "parent_sha256": "97be04c3e64b1e3e6f62fa889f3a2e907b42cc5b75b713f7e48ae45c91dba476",
+      "recipe": {
+        "kind": "truncate",
+        "length": 524288,
+        "parent_size": 2097152
+      },
+      "result_sha256": "f9d0c04fb5c93685da3ba376f73825110b2c737d4db94c29ae34ff16c681b43a",
+      "size_bytes": 524288
+    },
+    "sonic_alias_injection_a19": {
+      "file": "sonic_alias_injection_a19.bin",
+      "parent": "Sonic2SG.md",
+      "parent_sha256": "193bc4064ce0daf27ea9e908ed246d87ec576cc294833badebb590b6ad8e8f6b",
+      "recipe": {
+        "bit": 19,
+        "kind": "alias_injection",
+        "stride": 524288
+      },
+      "result_sha256": "4c6fcc739551a34cfcdbdcfc336a773992443f20efae617975bc8ad6cc8acf4e",
+      "size_bytes": 1048576
+    },
+    "sonic_alternating_window": {
+      "file": "sonic_alternating_window.bin",
+      "parent": "Sonic2SG.md",
+      "parent_sha256": "193bc4064ce0daf27ea9e908ed246d87ec576cc294833badebb590b6ad8e8f6b",
+      "recipe": {
+        "affected_windows": [
+          [
+            0,
+            4096
+          ],
+          [
+            8192,
+            12288
+          ],
+          [
+            16384,
+            20480
+          ],
+          [
+            24576,
+            28672
+          ],
+          [
+            32768,
+            36864
+          ],
+          [
+            40960,
+            45056
+          ],
+          [
+            49152,
+            53248
+          ],
+          [
+            57344,
+            61440
+          ],
+          [
+            65536,
+            69632
+          ],
+          [
+            73728,
+            77824
+          ],
+          [
+            81920,
+            86016
+          ],
+          [
+            90112,
+            94208
+          ],
+          [
+            98304,
+            102400
+          ],
+          [
+            106496,
+            110592
+          ],
+          [
+            114688,
+            118784
+          ],
+          [
+            122880,
+            126976
+          ],
+          [
+            131072,
+            135168
+          ],
+          [
+            139264,
+            143360
+          ],
+          [
+            147456,
+            151552
+          ],
+          [
+            155648,
+            159744
+          ],
+          [
+            163840,
+            167936
+          ],
+          [
+            172032,
+            176128
+          ],
+          [
+            180224,
+            184320
+          ],
+          [
+            188416,
+            192512
+          ],
+          [
+            196608,
+            200704
+          ],
+          [
+            204800,
+            208896
+          ],
+          [
+            212992,
+            217088
+          ],
+          [
+            221184,
+            225280
+          ],
+          [
+            229376,
+            233472
+          ],
+          [
+            237568,
+            241664
+          ],
+          [
+            245760,
+            249856
+          ],
+          [
+            253952,
+            258048
+          ],
+          [
+            262144,
+            266240
+          ],
+          [
+            270336,
+            274432
+          ],
+          [
+            278528,
+            282624
+          ],
+          [
+            286720,
+            290816
+          ],
+          [
+            294912,
+            299008
+          ],
+          [
+            303104,
+            307200
+          ],
+          [
+            311296,
+            315392
+          ],
+          [
+            319488,
+            323584
+          ],
+          [
+            327680,
+            331776
+          ],
+          [
+            335872,
+            339968
+          ],
+          [
+            344064,
+            348160
+          ],
+          [
+            352256,
+            356352
+          ],
+          [
+            360448,
+            364544
+          ],
+          [
+            368640,
+            372736
+          ],
+          [
+            376832,
+            380928
+          ],
+          [
+            385024,
+            389120
+          ],
+          [
+            393216,
+            397312
+          ],
+          [
+            401408,
+            405504
+          ],
+          [
+            409600,
+            413696
+          ],
+          [
+            417792,
+            421888
+          ],
+          [
+            425984,
+            430080
+          ],
+          [
+            434176,
+            438272
+          ],
+          [
+            442368,
+            446464
+          ],
+          [
+            450560,
+            454656
+          ],
+          [
+            458752,
+            462848
+          ],
+          [
+            466944,
+            471040
+          ],
+          [
+            475136,
+            479232
+          ],
+          [
+            483328,
+            487424
+          ],
+          [
+            491520,
+            495616
+          ],
+          [
+            499712,
+            503808
+          ],
+          [
+            507904,
+            512000
+          ],
+          [
+            516096,
+            520192
+          ],
+          [
+            524288,
+            528384
+          ],
+          [
+            532480,
+            536576
+          ],
+          [
+            540672,
+            544768
+          ],
+          [
+            548864,
+            552960
+          ],
+          [
+            557056,
+            561152
+          ],
+          [
+            565248,
+            569344
+          ],
+          [
+            573440,
+            577536
+          ],
+          [
+            581632,
+            585728
+          ],
+          [
+            589824,
+            593920
+          ],
+          [
+            598016,
+            602112
+          ],
+          [
+            606208,
+            610304
+          ],
+          [
+            614400,
+            618496
+          ],
+          [
+            622592,
+            626688
+          ],
+          [
+            630784,
+            634880
+          ],
+          [
+            638976,
+            643072
+          ],
+          [
+            647168,
+            651264
+          ],
+          [
+            655360,
+            659456
+          ],
+          [
+            663552,
+            667648
+          ],
+          [
+            671744,
+            675840
+          ],
+          [
+            679936,
+            684032
+          ],
+          [
+            688128,
+            692224
+          ],
+          [
+            696320,
+            700416
+          ],
+          [
+            704512,
+            708608
+          ],
+          [
+            712704,
+            716800
+          ],
+          [
+            720896,
+            724992
+          ],
+          [
+            729088,
+            733184
+          ],
+          [
+            737280,
+            741376
+          ],
+          [
+            745472,
+            749568
+          ],
+          [
+            753664,
+            757760
+          ],
+          [
+            761856,
+            765952
+          ],
+          [
+            770048,
+            774144
+          ],
+          [
+            778240,
+            782336
+          ],
+          [
+            786432,
+            790528
+          ],
+          [
+            794624,
+            798720
+          ],
+          [
+            802816,
+            806912
+          ],
+          [
+            811008,
+            815104
+          ],
+          [
+            819200,
+            823296
+          ],
+          [
+            827392,
+            831488
+          ],
+          [
+            835584,
+            839680
+          ],
+          [
+            843776,
+            847872
+          ],
+          [
+            851968,
+            856064
+          ],
+          [
+            860160,
+            864256
+          ],
+          [
+            868352,
+            872448
+          ],
+          [
+            876544,
+            880640
+          ],
+          [
+            884736,
+            888832
+          ],
+          [
+            892928,
+            897024
+          ],
+          [
+            901120,
+            905216
+          ],
+          [
+            909312,
+            913408
+          ],
+          [
+            917504,
+            921600
+          ],
+          [
+            925696,
+            929792
+          ],
+          [
+            933888,
+            937984
+          ],
+          [
+            942080,
+            946176
+          ],
+          [
+            950272,
+            954368
+          ],
+          [
+            958464,
+            962560
+          ],
+          [
+            966656,
+            970752
+          ],
+          [
+            974848,
+            978944
+          ],
+          [
+            983040,
+            987136
+          ],
+          [
+            991232,
+            995328
+          ],
+          [
+            999424,
+            1003520
+          ],
+          [
+            1007616,
+            1011712
+          ],
+          [
+            1015808,
+            1019904
+          ],
+          [
+            1024000,
+            1028096
+          ],
+          [
+            1032192,
+            1036288
+          ],
+          [
+            1040384,
+            1044480
+          ]
+        ],
+        "kind": "alternating_window_corruption",
+        "mask": 8,
+        "pattern_kind": "synthetic_pattern",
+        "value": 0,
+        "window": 4096
+      },
+      "result_sha256": "aa0f614ecb76baf453b5112187c55b30cc9ae38e281a8ed72953e10da920f282",
+      "size_bytes": 1048576
+    },
+    "sonic_metadata_checksum": {
+      "file": "sonic_metadata_checksum.bin",
+      "parent": "Sonic2SG.md",
+      "parent_sha256": "193bc4064ce0daf27ea9e908ed246d87ec576cc294833badebb590b6ad8e8f6b",
+      "recipe": {
+        "field": "checksum",
+        "kind": "metadata_corruption",
+        "length": 2,
+        "offset": 398,
+        "operation": "xor_stored_checksum_0xffff"
+      },
+      "result_sha256": "963a1d075169be643952905ab6ec0ee379ebc3c829a7e682f64baa5e0e65d63d",
+      "size_bytes": 1048576
+    },
+    "sonic_single_bit_corruption": {
+      "file": "sonic_single_bit_corruption.bin",
+      "parent": "Sonic2SG.md",
+      "parent_sha256": "193bc4064ce0daf27ea9e908ed246d87ec576cc294833badebb590b6ad8e8f6b",
+      "recipe": {
+        "bit": 0,
+        "kind": "single_bit_corruption",
+        "offset": 500000
+      },
+      "result_sha256": "abf66e2c5b31a3ef8b6558b2741c393e38b6c2f1a0c09d8b2428cbdb3bdd0913",
+      "size_bytes": 1048576
+    },
+    "sonic_stuck_at_one_d3": {
+      "file": "sonic_stuck_at_one_d3.bin",
+      "parent": "Sonic2SG.md",
+      "parent_sha256": "193bc4064ce0daf27ea9e908ed246d87ec576cc294833badebb590b6ad8e8f6b",
+      "recipe": {
+        "bit_in_byte": 3,
+        "kind": "stuck_at_one_data_line",
+        "lane": "low",
+        "lane_offsets": "odd",
+        "line": 3
+      },
+      "result_sha256": "40f3b195f112e4e9b0112b4615b1ef30cc1e385ba792b517c278999984d6874d",
+      "size_bytes": 1048576
+    },
+    "sonic_stuck_at_one_d9": {
+      "file": "sonic_stuck_at_one_d9.bin",
+      "parent": "Sonic2SG.md",
+      "parent_sha256": "193bc4064ce0daf27ea9e908ed246d87ec576cc294833badebb590b6ad8e8f6b",
+      "recipe": {
+        "bit_in_byte": 1,
+        "kind": "stuck_at_one_data_line",
+        "lane": "high",
+        "lane_offsets": "even",
+        "line": 9
+      },
+      "result_sha256": "cf4dee6ee06ad79d7270d9700399296b01b93c05d96570950fb40741ede5d704",
+      "size_bytes": 1048576
+    },
+    "sonic_truncate_100000": {
+      "file": "sonic_truncate_100000.bin",
+      "parent": "Sonic2SG.md",
+      "parent_sha256": "193bc4064ce0daf27ea9e908ed246d87ec576cc294833badebb590b6ad8e8f6b",
+      "recipe": {
+        "kind": "truncate",
+        "length": 100000,
+        "parent_size": 1048576
+      },
+      "result_sha256": "cbfcba0ae733164fafe86fc6f2ad527c88ec1cc7342b51e60203db06ea159a11",
+      "size_bytes": 100000
+    }
+  },
+  "schema": "cartdiag-mutations-manifest-1"
+}

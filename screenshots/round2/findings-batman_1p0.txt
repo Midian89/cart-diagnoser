@@ -1,0 +1,42 @@
+Board: 171-5703 (established, exact_revision)
+
+The ROM is alive -- structured data is arriving -- but the dump is faulty: 8 data line(s) held constant: D4, D5, D6, D7, D12, D13, D14, D15; address aliasing on byte address bit(s) A14, A15, A17 (mask 0x2C000, verified against the whole image); the image holds 65536 unique bytes; Genesis header present (system '\x03\x05\x07\x01\x00\x0D\x05\x07\x01\x00\x04\x02\x09\x06\x05', serial '\x07\x0D\x00\x04\x0D\x01\x05\x00\x01\x06\x00'); checksum INVALID. The faulty signals cluster on ROM pins 23-36 (top side of the package): inspect that stretch first -- its solder joints, its trace fan-out on both board faces, and under that edge of the chip. Leading hypothesis: Common local conductive-path fault (bridge or conductive contamination holding a group of neighbouring nets) (support 85.0 on the evidence-family ranking; bench measurement is required to confirm -- physical confirmation status: required).
+
+Stuck at 0: D4, D5, D6, D7, D12, D13, D14, D15
+Aliased address bits: A14, A15, A17
+Header checksum INVALID (stored 0x0005, computed 0xDA80)
+
+Catalogue candidates (exact) (ranking scores -- similarity, not probabilities):
+  Batman -- exact (registered fingerprint)
+
+Board claims (authorized):
+  ROM pin 23 (D4) connects to edge finger A28 (D4) [document derived].
+  Photo-derived route for net D4: recorded from board photographs; NOT continuity-verified. Treat as a guide for probing, not as fact.
+  ROM pin 25 (D5) connects to edge finger A25 (D5) [document derived].
+  Photo-derived route for net D5: recorded from board photographs; NOT continuity-verified. Treat as a guide for probing, not as fact.
+  ROM pin 27 (D6) connects to edge finger A22 (D6) [document derived].
+  Photo-derived route for net D6: recorded from board photographs; NOT continuity-verified. Treat as a guide for probing, not as fact.
+  ROM pin 29 (D7) connects to edge finger A19 (D7) [document derived].
+  Photo-derived route for net D7: recorded from board photographs; NOT continuity-verified. Treat as a guide for probing, not as fact.
+  ROM pin 24 (D12) connects to edge finger B25 (D12) [document derived].
+  Route of net D12 is UNRESOLVED: the net crosses board faces through a via whose location has not been verified. No route or location is claimed for this net.
+  ROM pin 26 (D13) connects to edge finger B24 (D13) [document derived].
+  Route of net D13 is UNRESOLVED: the net crosses board faces through a via whose location has not been verified. No route or location is claimed for this net.
+  ROM pin 28 (D14) connects to edge finger B23 (D14) [document derived].
+  Route of net D14 is UNRESOLVED: the net crosses board faces through a via whose location has not been verified. No route or location is claimed for this net.
+  ROM pin 30 (D15) connects to edge finger B22 (D15) [document derived].
+  Route of net D15 is UNRESOLVED: the net crosses board faces through a via whose location has not been verified. No route or location is claimed for this net.
+  ROM pin 36 (A13w) connects to edge finger A10 (A14) [document derived].
+  Photo-derived route for net A14: recorded from board photographs; NOT continuity-verified. Treat as a guide for probing, not as fact.
+  ROM pin 35 (A14w) connects to edge finger A12 (A15) [document derived].
+  Photo-derived route for net A15: recorded from board photographs; NOT continuity-verified. Treat as a guide for probing, not as fact.
+  ROM pin 33 (A16w) connects to edge finger A16 (A17) [document derived].
+  Photo-derived route for net A17: recorded from board photographs; NOT continuity-verified. Treat as a guide for probing, not as fact.
+
+Next steps:
+  - Record the ROM part marking and board model; photograph both sides before any soldering.
+  - Resistance matrix: every faulty net against every other, and each to GND and Vcc, with healthy lines as controls. A group reading ~0-2 ohm mutual and to ground confirms a common conductive fault.
+  - Diode-mode comparison, both polarities, faulty nets vs controls.
+  - Continuity from each faulty ROM pin to its edge finger (see the connectivity claims above).
+  - Only if a short needs isolating: lift the ROM and repeat the matrix on board and package separately.
+  - After repair, re-dump at the true size: the header checksum must validate and the full bit analysis must come back clean -- the standard a known-good control meets.

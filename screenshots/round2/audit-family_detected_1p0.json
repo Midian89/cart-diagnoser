@@ -1,0 +1,277 @@
+{
+  "window": {
+    "width": 1360,
+    "height": 800
+  },
+  "widgets": [
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 0,
+      "w": 800,
+      "h": 749,
+      "within_window": true
+    },
+    {
+      "class": "Canvas",
+      "x": 240,
+      "y": 37,
+      "w": 800,
+      "h": 712,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 0,
+      "w": 800,
+      "h": 37,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 654,
+      "y": 8,
+      "w": 124,
+      "h": 21,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 508,
+      "y": 8,
+      "w": 138,
+      "h": 21,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 418,
+      "y": 3,
+      "w": 82,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 332,
+      "y": 3,
+      "w": 82,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 244,
+      "y": 3,
+      "w": 82,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 749,
+      "w": 800,
+      "h": 51,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 248,
+      "y": 775,
+      "w": 784,
+      "h": 19,
+      "within_window": true
+    },
+    {
+      "class": "TProgressbar",
+      "x": 248,
+      "y": 755,
+      "w": 784,
+      "h": 18,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 1040,
+      "y": 0,
+      "w": 320,
+      "h": 800,
+      "within_window": true
+    },
+    {
+      "class": "Text",
+      "x": 1050,
+      "y": 38,
+      "w": 300,
+      "h": 752,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 1050,
+      "y": 10,
+      "w": 63,
+      "h": 24,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 0,
+      "y": 0,
+      "w": 240,
+      "h": 800,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 759,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 724,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "Listbox",
+      "x": 10,
+      "y": 355,
+      "w": 220,
+      "h": 361,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 332,
+      "w": 69,
+      "h": 19,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 289,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 250,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TEntry",
+      "x": 10,
+      "y": 225,
+      "w": 220,
+      "h": 21,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 206,
+      "w": 160,
+      "h": 19,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 10,
+      "y": 171,
+      "w": 220,
+      "h": 21,
+      "within_window": true
+    },
+    {
+      "class": "TCombobox",
+      "x": 10,
+      "y": 144,
+      "w": 220,
+      "h": 21,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 125,
+      "w": 39,
+      "h": 19,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 82,
+      "w": 220,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TCombobox",
+      "x": 10,
+      "y": 57,
+      "w": 220,
+      "h": 21,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 38,
+      "w": 40,
+      "h": 19,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 10,
+      "w": 130,
+      "h": 24,
+      "within_window": true
+    }
+  ],
+  "all_within_window": true,
+  "widget_count": 30,
+  "state": "family_detected",
+  "map_state": "family_detected",
+  "canvas": {
+    "viewport": {
+      "width": 800,
+      "height": 712
+    },
+    "item_count": 4,
+    "out_of_bounds": [],
+    "all_items_within_viewport": true,
+    "text_item_count": 1,
+    "min_text_size": 10,
+    "pin_label_count": 0,
+    "pin_label_collisions": [],
+    "required_counts": {},
+    "counts_ok": true,
+    "counts": {
+      "canvas_items": 4,
+      "text_items": 1,
+      "pin_labels": 0
+    }
+  },
+  "scale_factor": 1.0,
+  "tk_scaling": 1.3333333333333333,
+  "status_text": "GENESIS cartridge expected. The board refines only when evidence establishes it.",
+  "progress_mode": "indeterminate",
+  "findings_chars": 1
+}

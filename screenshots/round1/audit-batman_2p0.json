@@ -1,0 +1,193 @@
+{
+  "window": {
+    "width": 1240,
+    "height": 760
+  },
+  "widgets": [
+    {
+      "class": "TFrame",
+      "x": 250,
+      "y": 0,
+      "w": 660,
+      "h": 692,
+      "within_window": true
+    },
+    {
+      "class": "Canvas",
+      "x": 250,
+      "y": 0,
+      "w": 660,
+      "h": 692,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 250,
+      "y": 692,
+      "w": 660,
+      "h": 68,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 258,
+      "y": 718,
+      "w": 644,
+      "h": 36,
+      "within_window": true
+    },
+    {
+      "class": "TProgressbar",
+      "x": 258,
+      "y": 698,
+      "w": 644,
+      "h": 18,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 910,
+      "y": 0,
+      "w": 330,
+      "h": 760,
+      "within_window": true
+    },
+    {
+      "class": "Text",
+      "x": 920,
+      "y": 58,
+      "w": 310,
+      "h": 692,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 920,
+      "y": 10,
+      "w": 120,
+      "h": 44,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 0,
+      "y": 0,
+      "w": 250,
+      "h": 760,
+      "within_window": true
+    },
+    {
+      "class": "Listbox",
+      "x": 10,
+      "y": 562,
+      "w": 230,
+      "h": 194,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 522,
+      "w": 137,
+      "h": 36,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 462,
+      "w": 230,
+      "h": 48,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 406,
+      "w": 230,
+      "h": 48,
+      "within_window": true
+    },
+    {
+      "class": "TEntry",
+      "x": 10,
+      "y": 364,
+      "w": 230,
+      "h": 38,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 328,
+      "w": 230,
+      "h": 36,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 10,
+      "y": 276,
+      "w": 230,
+      "h": 38,
+      "within_window": true
+    },
+    {
+      "class": "TCombobox",
+      "x": 10,
+      "y": 232,
+      "w": 230,
+      "h": 38,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 196,
+      "w": 73,
+      "h": 36,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 136,
+      "w": 230,
+      "h": 48,
+      "within_window": true
+    },
+    {
+      "class": "TCombobox",
+      "x": 10,
+      "y": 94,
+      "w": 230,
+      "h": 38,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 58,
+      "w": 78,
+      "h": 36,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 10,
+      "w": 230,
+      "h": 44,
+      "within_window": true
+    }
+  ],
+  "all_within_window": true,
+  "widget_count": 22,
+  "state": "batman",
+  "map_state": "physical_diagnosis_complete",
+  "scale_factor": 2.0,
+  "tk_scaling": 2.6666666666666665,
+  "status_text": "The ROM is alive -- structured data is arriving -- but the dump is faulty: 8 data line(s) held constant: D4, D5, D6, D7, D12, D13, D14, D15; address aliasing on byte address bit(s) A14, A15, A17 (mask 0x2C000, verified against the whole image); the image holds 65536 unique bytes; Genesis header present (system '............\t..', serial '...........'); checksum INVALID. The faulty signals cluster on ROM pins 23-36 (top side of the package): inspect that stretch first -- its solder joints, its trace fan-out on both board faces, and under that edge of the chip. Leading hypothesis: Common local conductive-path fault (bridge or conductive contamination holding a group of neighbouring nets) (support 85.0 on the evidence-family ranking; bench measurement is required to confirm -- physical confirmation status: required).",
+  "progress_mode": "indeterminate",
+  "findings_chars": 4462
+}

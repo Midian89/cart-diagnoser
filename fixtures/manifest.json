@@ -1,0 +1,239 @@
+{
+  "base": "Sonic2SG.md (clean control image)",
+  "fixtures": {
+    "stuck0_single": {
+      "file": "stuck0_single.bin",
+      "size_bytes": 1048576,
+      "sha256": "70407ae2082269a53008c057047eeee9c1d639c5a92511798bc9a54a71ea21d0",
+      "ground_truth": {
+        "constant_zero_data_bits": [
+          "D3"
+        ],
+        "constant_one_data_bits": []
+      }
+    },
+    "stuck1_single": {
+      "file": "stuck1_single.bin",
+      "size_bytes": 1048576,
+      "sha256": "e4581b5a40d313017411d1eac8959724671d866033c3d6819371212a887c5944",
+      "ground_truth": {
+        "constant_zero_data_bits": [],
+        "constant_one_data_bits": [
+          "D10"
+        ]
+      }
+    },
+    "masked_nibble": {
+      "file": "masked_nibble.bin",
+      "size_bytes": 1048576,
+      "sha256": "a27eb3b2db6ec6ca8d8783572e6832b3757ecdfc2fdd4d1038cfefe535a8f6c4",
+      "ground_truth": {
+        "constant_zero_data_bits": [
+          "D4",
+          "D5",
+          "D6",
+          "D7",
+          "D12",
+          "D13",
+          "D14",
+          "D15"
+        ],
+        "constant_zero_byte_bits": [
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    "multiple_data_faults": {
+      "file": "multiple_data_faults.bin",
+      "size_bytes": 1048576,
+      "sha256": "ed992e9ef3189b85eb8e5bfbead226538b1f4477610256a699c6d4b3d02bc682",
+      "ground_truth": {
+        "constant_zero_data_bits": [
+          "D1",
+          "D6"
+        ],
+        "constant_one_data_bits": [
+          "D14"
+        ]
+      }
+    },
+    "alias_single": {
+      "file": "alias_single.bin",
+      "size_bytes": 1048576,
+      "sha256": "4c6fcc739551a34cfcdbdcfc336a773992443f20efae617975bc8ad6cc8acf4e",
+      "ground_truth": {
+        "alias_bits": [
+          19
+        ],
+        "size": 1048576
+      }
+    },
+    "alias_combined": {
+      "file": "alias_combined.bin",
+      "size_bytes": 1048576,
+      "sha256": "cbafdae16d1c0f391a35d65e8538a370954688f23ee9552ef82059f49eba2fff",
+      "ground_truth": {
+        "alias_bits": [
+          17,
+          18,
+          19
+        ],
+        "size": 1048576
+      }
+    },
+    "biased_bit": {
+      "file": "biased_bit.bin",
+      "size_bytes": 1048576,
+      "sha256": "1219d5d2a29a59e5c5d15ab1d0c56a66fe3e1ec3c90de4dd6c109d285188b022",
+      "ground_truth": {
+        "bit": "D6",
+        "expected_class": "strongly_biased",
+        "minority_proportion": 0.0078125,
+        "set_words": 4096,
+        "total_words": 524288
+      }
+    },
+    "data_plus_address": {
+      "file": "data_plus_address.bin",
+      "size_bytes": 1048576,
+      "sha256": "384abe8c792bc14ed8a75c6eef5c897179b1e2a8af8baa31973f4246ed296961",
+      "ground_truth": {
+        "constant_zero_data_bits": [
+          "D5"
+        ],
+        "alias_bits": [
+          18,
+          19
+        ],
+        "size": 1048576
+      }
+    },
+    "repeated_legit": {
+      "file": "repeated_legit.bin",
+      "size_bytes": 65536,
+      "sha256": "c20c263a337729778e278fb2fae08005fd92b30db57a4bcd1779c227a1f8e1df",
+      "ground_truth": {
+        "alias_bits": [
+          14,
+          15
+        ],
+        "size": 65536,
+        "fault_injected": false
+      }
+    },
+    "corrupted_header": {
+      "file": "corrupted_header.bin",
+      "size_bytes": 1048576,
+      "sha256": "3bb7461027f97ba2c653645e55dfbc63bb3d69033d1f03191bf4d7a871ec7dc1",
+      "ground_truth": {
+        "header_range": [
+          256,
+          512
+        ],
+        "body_intact_from": 512,
+        "identifies_as": "Sonic the Hedgehog 2"
+      }
+    },
+    "truncated": {
+      "file": "truncated.bin",
+      "size_bytes": 700000,
+      "sha256": "29906e2e4f8c492e0bed7b15accfd05a4d27dd6c62ad981dca7ebd88d6ca1814",
+      "ground_truth": {
+        "size": 700000,
+        "size_power_of_two": false
+      }
+    },
+    "zero_padded": {
+      "file": "zero_padded.bin",
+      "size_bytes": 1572864,
+      "sha256": "9abde4030bff996532e591370c14623c832c87c11e3e0455eb60c63ad40091ad",
+      "ground_truth": {
+        "size": 1572864,
+        "size_power_of_two": false,
+        "constant_zero_data_bits": [],
+        "constant_one_data_bits": []
+      }
+    },
+    "intermittent_b": {
+      "file": "intermittent_b.bin",
+      "size_bytes": 1048576,
+      "sha256": "25e96692c56e0f73f07daf932f307786f6e3128bcaf04d02fdf35c9cbefdac3d",
+      "ground_truth": {
+        "differing_bytes": 37,
+        "differing_offsets": [
+          1000,
+          26000,
+          51000,
+          76000,
+          101000,
+          126000,
+          151000,
+          176000,
+          201000,
+          226000,
+          251000,
+          276000,
+          301000,
+          326000,
+          351000,
+          376000,
+          401000,
+          426000,
+          451000,
+          476000,
+          501000,
+          526000,
+          551000,
+          576000,
+          601000,
+          626000,
+          651000,
+          676000,
+          701000,
+          726000,
+          751000,
+          776000,
+          801000,
+          826000,
+          851000,
+          876000,
+          901000
+        ],
+        "base_is_clean": true
+      }
+    },
+    "partial_alias": {
+      "file": "partial_alias.bin",
+      "size_bytes": 524288,
+      "sha256": "8058bdb2fd3c5efb576c5be104ef70c6845ab10044f152cafd48179835bb2f9d",
+      "ground_truth": {
+        "size": 524288,
+        "exact_alias_bits": [],
+        "partial_bits_include": [
+          16,
+          17
+        ],
+        "mismatch_cluster_start": 131072
+      }
+    },
+    "regional_variant": {
+      "file": "regional_variant.bin",
+      "size_bytes": 1048576,
+      "sha256": "032550498ce4c56ff5b2b2542299a0383ad17cb7a1d164dfd9d5eec1907dbaea",
+      "ground_truth": {
+        "differs_from_base_in_bits": [
+          4,
+          5
+        ],
+        "differing_bytes": 300,
+        "region": [
+          262144,
+          262444
+        ]
+      }
+    }
+  }
+}

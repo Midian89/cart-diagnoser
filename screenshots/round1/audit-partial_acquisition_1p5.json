@@ -1,0 +1,201 @@
+{
+  "window": {
+    "width": 1240,
+    "height": 760
+  },
+  "widgets": [
+    {
+      "class": "TFrame",
+      "x": 250,
+      "y": 0,
+      "w": 660,
+      "h": 699,
+      "within_window": true
+    },
+    {
+      "class": "Canvas",
+      "x": 250,
+      "y": 0,
+      "w": 660,
+      "h": 699,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 250,
+      "y": 699,
+      "w": 660,
+      "h": 61,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 258,
+      "y": 725,
+      "w": 644,
+      "h": 29,
+      "within_window": true
+    },
+    {
+      "class": "TProgressbar",
+      "x": 258,
+      "y": 705,
+      "w": 644,
+      "h": 18,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 910,
+      "y": 0,
+      "w": 330,
+      "h": 760,
+      "within_window": true
+    },
+    {
+      "class": "Text",
+      "x": 920,
+      "y": 48,
+      "w": 310,
+      "h": 702,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 920,
+      "y": 10,
+      "w": 91,
+      "h": 34,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 0,
+      "y": 0,
+      "w": 250,
+      "h": 760,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 719,
+      "w": 230,
+      "h": 37,
+      "within_window": true
+    },
+    {
+      "class": "Listbox",
+      "x": 10,
+      "y": 475,
+      "w": 230,
+      "h": 236,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 442,
+      "w": 103,
+      "h": 29,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 389,
+      "w": 230,
+      "h": 41,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 340,
+      "w": 230,
+      "h": 41,
+      "within_window": true
+    },
+    {
+      "class": "TEntry",
+      "x": 10,
+      "y": 305,
+      "w": 230,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 276,
+      "w": 230,
+      "h": 29,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 10,
+      "y": 231,
+      "w": 230,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TCombobox",
+      "x": 10,
+      "y": 194,
+      "w": 230,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 165,
+      "w": 55,
+      "h": 29,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 112,
+      "w": 230,
+      "h": 41,
+      "within_window": true
+    },
+    {
+      "class": "TCombobox",
+      "x": 10,
+      "y": 77,
+      "w": 230,
+      "h": 31,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 48,
+      "w": 59,
+      "h": 29,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 10,
+      "w": 190,
+      "h": 34,
+      "within_window": true
+    }
+  ],
+  "all_within_window": true,
+  "widget_count": 23,
+  "state": "partial_acquisition",
+  "map_state": "dump_available",
+  "scale_factor": 1.5,
+  "tk_scaling": 1.99803343166175,
+  "status_text": "Partial acquisition: 524,288 of 2,097,152 bytes received (25%); missing ranges are never padded. The ROM is alive -- structured data is arriving -- but the dump is faulty: 8 data line(s) held constant: D8, D9, D10, D11, D12, D13, D14, D15; address aliasing on byte address bit(s) A9, A10, A18 (mask 0x40600, verified against the whole image); the image holds 65536 unique bytes; Genesis header present (system 'E.A.G.N.S.S. .', serial 'M.T.4.3.6. .0'); checksum INVALID. The cartridge's board is NOT established by any evidence, so no pin mapping is claimed for these signals: identifying the board from the physical cartridge comes before any pin-level work. Leading hypothesis: Common local conductive-path fault (bridge or conductive contamination holding a group of neighbouring nets) (support 40.0 on the evidence-family ranking; bench measurement is required to confirm -- physical confirmation status: required).",
+  "progress_mode": "indeterminate",
+  "findings_chars": 2253
+}

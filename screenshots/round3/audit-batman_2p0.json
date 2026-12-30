@@ -1,0 +1,223 @@
+{
+  "window": {
+    "width": 1900,
+    "height": 1061
+  },
+  "widgets": [
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 0,
+      "w": 1340,
+      "h": 737,
+      "within_window": true
+    },
+    {
+      "class": "Canvas",
+      "x": 240,
+      "y": 54,
+      "w": 1340,
+      "h": 683,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 0,
+      "w": 1340,
+      "h": 54,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 1007,
+      "y": 8,
+      "w": 230,
+      "h": 38,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 739,
+      "y": 8,
+      "w": 260,
+      "h": 38,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 572,
+      "y": 3,
+      "w": 159,
+      "h": 48,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 409,
+      "y": 3,
+      "w": 159,
+      "h": 48,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 244,
+      "y": 3,
+      "w": 159,
+      "h": 48,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 737,
+      "w": 1340,
+      "h": 324,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 248,
+      "y": 763,
+      "w": 1324,
+      "h": 292,
+      "within_window": true
+    },
+    {
+      "class": "TProgressbar",
+      "x": 248,
+      "y": 743,
+      "w": 1324,
+      "h": 18,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 1580,
+      "y": 0,
+      "w": 320,
+      "h": 1061,
+      "within_window": true
+    },
+    {
+      "class": "Text",
+      "x": 1590,
+      "y": 58,
+      "w": 300,
+      "h": 993,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 1590,
+      "y": 10,
+      "w": 120,
+      "h": 44,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 0,
+      "y": 0,
+      "w": 240,
+      "h": 1061,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 1031,
+      "w": 220,
+      "h": 26,
+      "within_window": true
+    },
+    {
+      "class": "Listbox",
+      "x": 10,
+      "y": 885,
+      "w": 220,
+      "h": 134,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 847,
+      "w": 220,
+      "h": 36,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 483,
+      "w": 214,
+      "h": 356,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 315,
+      "w": 200,
+      "h": 164,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 113,
+      "w": 215,
+      "h": 196,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 63,
+      "w": 220,
+      "h": 48,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 10,
+      "w": 220,
+      "h": 49,
+      "within_window": true
+    }
+  ],
+  "all_within_window": true,
+  "widget_count": 23,
+  "state": "batman",
+  "map_state": "physical_diagnosis_complete",
+  "canvas": {
+    "viewport": {
+      "width": 1340,
+      "height": 683
+    },
+    "item_count": 223,
+    "out_of_bounds": [],
+    "all_items_within_viewport": true,
+    "text_item_count": 155,
+    "min_text_size": 8,
+    "pin_label_count": 42,
+    "pin_label_collisions": [],
+    "required_counts": {
+      "pin_labels": 42
+    },
+    "counts_ok": true,
+    "counts": {
+      "canvas_items": 223,
+      "text_items": 155,
+      "pin_labels": 42
+    }
+  },
+  "scale_factor": 2.0,
+  "tk_scaling": 2.6666666666666665,
+  "status_text": "The ROM is alive -- structured data is arriving -- but the dump is faulty: 8 data line(s) held constant: D4, D5, D6, D7, D12, D13, D14, D15; address aliasing on byte address bit(s) A14, A15, A17 (mask 0x2C000, verified against the whole image); the image holds 65536 unique bytes; Genesis header present (system '\\x03\\x05\\x07\\x01\\x00\\x0D\\x05\\x07\\x01\\x00\\x04\\x02\\x09\\x06\\x05', serial '\\x07\\x0D\\x00\\x04\\x0D\\x01\\x05\\x00\\x01\\x06\\x00'); checksum INVALID. The faulty signals cluster on ROM pins 23-36 (top side of the package): inspect that stretch first -- its solder joints, its trace fan-out on both board faces, and under that edge of the chip. Leading hypothesis: Common local conductive-path fault (bridge or conductive contamination holding a group of neighbouring nets) (support 85.0 on the evidence-family ranking; bench measurement is required to confirm -- physical confirmation status: required).",
+  "progress_mode": "indeterminate",
+  "findings_chars": 4374
+}

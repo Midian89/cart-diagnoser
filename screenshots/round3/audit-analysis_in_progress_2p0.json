@@ -1,0 +1,221 @@
+{
+  "window": {
+    "width": 1900,
+    "height": 1061
+  },
+  "widgets": [
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 0,
+      "w": 1340,
+      "h": 993,
+      "within_window": true
+    },
+    {
+      "class": "Canvas",
+      "x": 240,
+      "y": 54,
+      "w": 1340,
+      "h": 939,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 0,
+      "w": 1340,
+      "h": 54,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 1007,
+      "y": 8,
+      "w": 230,
+      "h": 38,
+      "within_window": true
+    },
+    {
+      "class": "TCheckbutton",
+      "x": 739,
+      "y": 8,
+      "w": 260,
+      "h": 38,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 572,
+      "y": 3,
+      "w": 159,
+      "h": 48,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 409,
+      "y": 3,
+      "w": 159,
+      "h": 48,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 244,
+      "y": 3,
+      "w": 159,
+      "h": 48,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 240,
+      "y": 993,
+      "w": 1340,
+      "h": 68,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 248,
+      "y": 1019,
+      "w": 1324,
+      "h": 36,
+      "within_window": true
+    },
+    {
+      "class": "TProgressbar",
+      "x": 248,
+      "y": 999,
+      "w": 1324,
+      "h": 18,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 1580,
+      "y": 0,
+      "w": 320,
+      "h": 1061,
+      "within_window": true
+    },
+    {
+      "class": "Text",
+      "x": 1590,
+      "y": 58,
+      "w": 300,
+      "h": 993,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 1590,
+      "y": 10,
+      "w": 120,
+      "h": 44,
+      "within_window": true
+    },
+    {
+      "class": "TFrame",
+      "x": 0,
+      "y": 0,
+      "w": 240,
+      "h": 1061,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 1031,
+      "w": 220,
+      "h": 26,
+      "within_window": true
+    },
+    {
+      "class": "Listbox",
+      "x": 10,
+      "y": 885,
+      "w": 220,
+      "h": 134,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 847,
+      "w": 220,
+      "h": 36,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 483,
+      "w": 214,
+      "h": 356,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 315,
+      "w": 200,
+      "h": 164,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 113,
+      "w": 215,
+      "h": 196,
+      "within_window": true
+    },
+    {
+      "class": "TButton",
+      "x": 10,
+      "y": 63,
+      "w": 220,
+      "h": 48,
+      "within_window": true
+    },
+    {
+      "class": "TLabel",
+      "x": 10,
+      "y": 10,
+      "w": 220,
+      "h": 49,
+      "within_window": true
+    }
+  ],
+  "all_within_window": true,
+  "widget_count": 23,
+  "state": "analysis_in_progress",
+  "map_state": "dump_available",
+  "canvas": {
+    "viewport": {
+      "width": 1340,
+      "height": 939
+    },
+    "item_count": 5,
+    "out_of_bounds": [],
+    "all_items_within_viewport": true,
+    "text_item_count": 2,
+    "min_text_size": 10,
+    "pin_label_count": 0,
+    "pin_label_collisions": [],
+    "required_counts": {},
+    "counts_ok": true,
+    "counts": {
+      "canvas_items": 5,
+      "text_items": 2,
+      "pin_labels": 0
+    }
+  },
+  "scale_factor": 2.0,
+  "tk_scaling": 2.6666666666666665,
+  "status_text": "Diagnosing RedZone.md...",
+  "progress_mode": "indeterminate",
+  "findings_chars": 1
+}
